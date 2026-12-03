@@ -13,37 +13,22 @@ const _playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://zprroofing.com"),
+  metadataBase: new URL("https://www.zprroofing.com"),
   title: {
-    default: "ZPR Roofing | Professional Roofing Services in Rockford, IL",
-    template: "%s | ZPR Roofing",
+    default: "ZPR Roofing | Roofer in Rockford, IL & Southern Wisconsin",
+    template: "%s",
   },
   description:
-    "Professional roofing contractor offering dependable roofing solutions for homeowners. Locally owned and operated. Se habla español.",
-  keywords: [
-    "roofing Rockford IL",
-    "roof repair Rockford",
-    "roof installation",
-    "licensed roofer",
-    "storm damage repair",
-    "roof replacement",
-    "Northern Illinois roofing",
-  ],
+    "Family-owned roofing contractor serving Northern Illinois and Southern Wisconsin. Roof repair, replacement, metal, commercial and storm damage. Free estimates.",
   authors: [{ name: "ZPR Roofing" }],
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://zprroofing.com",
-    title: "ZPR Roofing | Professional Roofing Services in Rockford, IL",
-    description:
-      "Professional roofing contractor offering dependable roofing solutions for homeowners. Locally owned and operated. Se habla español.",
+    url: "https://www.zprroofing.com",
     siteName: "ZPR Roofing",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ZPR Roofing | Professional Roofing Services",
-    description:
-      "Professional roofing contractor offering dependable roofing solutions for homeowners. Locally owned and operated. Se habla español.",
   },
   robots: {
     index: true,
@@ -56,7 +41,6 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-
   icons: {
     icon: "/tab-logo.png",
     shortcut: "/tab-logo.png",
@@ -75,6 +59,10 @@ export default function RootLayout({
         <meta
           name="google-site-verification"
           content="NiC6IylfCAzclWxmgAPnSclJry1FegpyeW5TNUck2UQ"
+        />
+        <meta
+          name="google-site-verification"
+          content="CCCAzdp08PKwCUqZwT3vyK0kqMAM4RR-g2oC7UkpGZU"
         />
         <link
           rel="icon"
