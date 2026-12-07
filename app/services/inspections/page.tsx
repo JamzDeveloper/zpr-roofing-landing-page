@@ -60,14 +60,19 @@ const FAQS = [
 
 const GALLERY = [
   {
-    image: "/projects/repair-ridge.jpg",
-    title: "Hip roof inspection",
-    description: "A hip roof photographed from the roof edge during an inspection.",
+    image: "/projects/inspection-1.jpg",
+    alt: "Cracked shingles from age",
+    caption: "Cracked shingles from age, found during a roof inspection.",
   },
   {
-    image: "/projects/repair-inspection-hip.jpg",
-    title: "Ridge and hip detail",
-    description: "Ridge and hip lines on a shingle roof during an inspection.",
+    image: "/projects/inspection-2.jpg",
+    alt: "A single cracked shingle",
+    caption: "A cracked shingle found during an inspection.",
+  },
+  {
+    image: "/projects/inspection-3.jpg",
+    alt: "Water stain from a chimney leak, seen from inside the attic",
+    caption: "A chimney leak from loose flashing, traced from inside the attic.",
   },
 ];
 
@@ -128,15 +133,15 @@ export default function InspectionsPage() {
         <div className="container mx-auto max-w-5xl">
           <div className="relative aspect-[16/10] md:aspect-[21/9] rounded-2xl overflow-hidden bg-secondary border border-border">
             <Image
-              src="/projects/inspections-hero.jpg"
-              alt="Roof-level view of a hip roof during an inspection"
+              src="/projects/inspection-header.jpg"
+              alt="Torn and punctured shingles on a roof"
               fill
               sizes="(max-width: 1024px) 100vw, 1024px"
               className="object-cover"
             />
           </div>
           <p className="text-sm text-muted-foreground text-center mt-4 italic">
-            A hip roof photographed from the roof edge during an inspection.
+            Torn and punctured shingles found during a roof inspection.
           </p>
         </div>
       </section>
@@ -174,20 +179,19 @@ export default function InspectionsPage() {
               From recent inspections
             </h2>
           </div>
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-6">
             {GALLERY.map((p) => (
-              <div key={p.image} className="group">
-                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border mb-3">
+              <div key={p.image}>
+                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
                   <Image
                     src={p.image}
-                    alt={p.description}
+                    alt={p.alt}
                     fill
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                    className="object-cover"
                   />
                 </div>
-                <h3 className="font-semibold text-foreground mb-1">{p.title}</h3>
-                <p className="text-sm text-muted-foreground">{p.description}</p>
+                <p className="text-sm text-muted-foreground text-center mt-3 italic">{p.caption}</p>
               </div>
             ))}
           </div>

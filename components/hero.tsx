@@ -17,11 +17,13 @@ export function Hero() {
         <div className="absolute inset-0 bg-black/50" />
       </div>
 
-      <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-6">
+      <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-6 pt-24 md:pt-20">
         <div className="flex flex-col sm:flex-row items-center gap-3 mb-6 animate-slide-in">
           <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20">
             <ShieldCheck className="w-4 h-4 text-white" />
-            <span className="text-sm font-medium text-white tracking-wide">Insured & Licensed #104018820</span>
+            <span className="text-xs sm:text-sm font-medium text-white tracking-wide text-center">
+              Insured &amp; Licensed: IL #104018820 | WI #4484-DCFR
+            </span>
           </div>
         </div>
 

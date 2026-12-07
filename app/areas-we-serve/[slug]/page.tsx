@@ -63,32 +63,73 @@ function RichText({ text }: { text: string }) {
 
 function PhotoBlock({ city }: { city: City }) {
   if (city.photo.kind === "pair") {
+    const beforeAlt = city.photo.beforeAlt ?? `${city.photo.alt} — before`;
+    const afterAlt = city.photo.afterAlt ?? `${city.photo.alt} — after`;
     return (
-      <div className="grid md:grid-cols-2 gap-4">
-        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
-          <Image
-            src={city.photo.before!}
-            alt={`${city.photo.alt} — before`}
-            fill
-            sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-cover"
-          />
-          <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
-            Before
-          </span>
+      <div className="space-y-6">
+        <div>
+          <div className="grid md:grid-cols-2 gap-4">
+            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
+              <Image
+                src={city.photo.before!}
+                alt={beforeAlt}
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover"
+              />
+              <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
+                Before
+              </span>
+            </div>
+            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
+              <Image
+                src={city.photo.after!}
+                alt={afterAlt}
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover"
+              />
+              <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
+                After
+              </span>
+            </div>
+          </div>
         </div>
-        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
-          <Image
-            src={city.photo.after!}
-            alt={`${city.photo.alt} — after`}
-            fill
-            sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-cover"
-          />
-          <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
-            After
-          </span>
-        </div>
+        {city.photo.secondPair && (
+          <div>
+            <div className="grid md:grid-cols-2 gap-4">
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
+                <Image
+                  src={city.photo.secondPair.before}
+                  alt={city.photo.secondPair.beforeAlt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
+                  Before
+                </span>
+              </div>
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
+                <Image
+                  src={city.photo.secondPair.after}
+                  alt={city.photo.secondPair.afterAlt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
+                  After
+                </span>
+              </div>
+            </div>
+            {city.photo.secondPair.caption && (
+              <p className="text-sm text-muted-foreground text-center mt-3 italic">
+                {city.photo.secondPair.caption}
+              </p>
+            )}
+          </div>
+        )}
       </div>
     );
   }

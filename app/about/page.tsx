@@ -33,9 +33,9 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="pt-32 pb-16 px-6">
         <div className="container mx-auto max-w-4xl text-center">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-medium mb-6">
-            <ShieldCheck className="w-3.5 h-3.5" />
-            Licensed & Insured #104018820
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-medium mb-6 flex-wrap justify-center">
+            <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
+            <span>Licensed &amp; Insured: IL #104018820 | WI #4484-DCFR</span>
           </div>
           <h1 className="font-[family-name:var(--font-display)] text-4xl md:text-6xl font-semibold text-balance mb-6">
             Building Trust, One Roof at a Time
@@ -176,8 +176,8 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
             {[
-              "Unlimited Illinois Roofing License",
-              "Wisconsin Roofing License",
+              "Unlimited Illinois Roofing License #104018820",
+              "Wisconsin Roofing License #4484-DCFR",
               "GAF Certified Contractor",
               "BBB Accredited Business",
               "Workers Compensation Insured",

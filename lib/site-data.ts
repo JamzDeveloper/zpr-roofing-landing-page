@@ -8,8 +8,11 @@ export const BUSINESS = {
   state: "IL",
   siteUrl: "https://www.zprroofing.com",
   hours: "Mon–Sun, 7am–7pm",
-  licenseIL: "Unlimited Illinois Roofing License",
-  licenseWI: "Wisconsin Roofing License",
+  licenseILNumber: "104018820",
+  licenseWINumber: "4484-DCFR",
+  licenseIL: "Unlimited Illinois Roofing License #104018820",
+  licenseWI: "Wisconsin Roofing License #4484-DCFR",
+  licenseLineShort: "IL #104018820 | WI #4484-DCFR",
   serviceArea: "Northern Illinois and Southern Wisconsin",
   tagline: "Excellence above. Protection below.",
   socials: {
@@ -21,15 +24,32 @@ export const BUSINESS = {
 } as const;
 
 export const SERVICES = [
+  { slug: "new-installation", label: "Roof Replacement", short: "Asphalt shingle, metal, tile, and specialty roofs installed by our in-house crew." },
+  { slug: "metal-roofing", label: "Metal Roofing", short: "Standing seam and exposed fastener metal roofs for homes and buildings." },
+  { slug: "commercial-roofing", label: "Commercial Roofing", short: "Flat and low-slope TPO and EPDM systems for businesses." },
   { slug: "roof-repair", label: "Roof Repair", short: "Leaks, damaged shingles, flashing, and vents fixed at the source." },
-  { slug: "new-installation", label: "Roof Replacement", short: "Asphalt shingle, metal, and tile roofs installed by our in-house crew." },
   { slug: "storm-damage", label: "Storm Damage", short: "Hail and wind damage inspected, documented with photos, and repaired." },
   { slug: "inspections", label: "Roof Inspections", short: "A straight answer on the condition of your roof, backed by photos." },
-  { slug: "metal-roofing", label: "Metal Roofing", short: "Standing seam metal roofs for farmhouses, acreage homes, and modern builds." },
-  { slug: "commercial-roofing", label: "Commercial Roofing", short: "Flat and low-slope TPO and EPDM systems for businesses." },
+  { slug: "siding", label: "Siding", short: "Siding installation and replacement by the same in-house crew." },
+  { slug: "soffit-fascia-gutters", label: "Soffit, Fascia & Gutters", short: "New gutters, gutter guards, and soffit and fascia replacement." },
 ] as const;
 
 export type ServiceSlug = (typeof SERVICES)[number]["slug"];
+
+export const SERVICE_GROUPS = [
+  {
+    label: "Roofing",
+    slugs: ["new-installation", "metal-roofing", "commercial-roofing"] as const,
+  },
+  {
+    label: "Repairs & Inspections",
+    slugs: ["roof-repair", "storm-damage", "inspections"] as const,
+  },
+  {
+    label: "Exterior",
+    slugs: ["siding", "soffit-fascia-gutters"] as const,
+  },
+] as const;
 
 export type CityState = "IL" | "WI";
 
@@ -49,6 +69,15 @@ export interface City {
     after?: string;
     alt: string;
     caption: string;
+    beforeAlt?: string;
+    afterAlt?: string;
+    secondPair?: {
+      before: string;
+      after: string;
+      beforeAlt: string;
+      afterAlt: string;
+      caption?: string;
+    };
   };
   mapQuery: string;
   services: ServiceSlug[];
@@ -163,10 +192,19 @@ export const CITIES: City[] = [
     neighborhoods:
       "Rock River waterfront, Harlem High School area, Rock Cut State Park nearby, Illinois Route 173, and Illinois Route 251.",
     photo: {
-      kind: "single",
-      src: "/projects/repair-final.jpg",
-      alt: "Finished section of new shingles after a roof repair",
-      caption: "A finished partial roof repair.",
+      kind: "pair",
+      before: "/projects/machesney-p1-before.jpg",
+      after: "/projects/machesney-p1-after.jpg",
+      alt: "Before and after: new architectural shingles and ridge vent on a Machesney Park, IL home",
+      beforeAlt: "Faded brown shingle hip roof over a house with tan siding, before replacement",
+      afterAlt: "New brown architectural shingle roof with a ZPR Roofing truck parked on the street",
+      caption: "Before and after: new architectural shingles and ridge vent.",
+      secondPair: {
+        before: "/projects/machesney-p2-before.jpg",
+        after: "/projects/machesney-p2-after.jpg",
+        beforeAlt: "Long brown shingle roof with an old ridge vent next to a wood fence, before replacement",
+        afterAlt: "New brown architectural shingle roof with a new ridge vent along the peak",
+      },
     },
     mapQuery: "Machesney Park, IL",
     services: ["roof-repair", "new-installation", "storm-damage"],
@@ -209,7 +247,7 @@ export const CITIES: City[] = [
       before: "/projects/low-slope-before.jpg",
       after: "/projects/low-slope-after.jpg",
       alt: "Low-slope roof during tear-off and after a new roof was installed",
-      caption: "Before and after: a residential low-slope roof installation.",
+      caption: "Before and after: a residential low-slope roof repair.",
     },
     mapQuery: "Rockford, IL",
     services: ["roof-repair", "new-installation", "storm-damage", "inspections", "metal-roofing", "commercial-roofing"],
@@ -249,10 +287,10 @@ export const CITIES: City[] = [
     neighborhoods: "Sagewood, The Ledges, Burr Oak Road area, Roscoe Village Center, and the Rock River.",
     photo: {
       kind: "pair",
-      before: "/projects/chimney-before.jpg",
-      after: "/projects/chimney-after.jpg",
-      alt: "Worn chimney flashing and shingles before a roof replacement, and new shingles and flashing after",
-      caption: "Before and after: an asphalt shingle roof replacement.",
+      before: "/projects/chimney-after.jpg",
+      after: "/projects/chimney-before.jpg",
+      alt: "Loose chimney flashing before a roof repair, and the finished repair after",
+      caption: "Before and after: chimney flashing repair.",
     },
     mapQuery: "Roscoe, IL",
     services: ["roof-repair", "new-installation", "storm-damage"],
@@ -379,9 +417,9 @@ export const CITIES: City[] = [
       "Courthouse Hill, Old Fourth Ward, Look West, Northeast Janesville (Milton Avenue and Wright Road), and the East Side.",
     photo: {
       kind: "single",
-      src: "/projects/repair-wood-edge.jpg",
-      alt: "Damaged wood at a roof edge being replaced during a repair",
-      caption: "Replacing damaged wood at the roof edge during a repair.",
+      src: "/projects/janesville-new.jpg",
+      alt: "Front of a stone ranch house with new dark gutters, soffit and fascia, seen from the street",
+      caption: "New gutters, soffit and fascia on a Janesville, WI home.",
     },
     mapQuery: "Janesville, WI",
     services: ["roof-repair", "new-installation", "storm-damage"],
@@ -421,10 +459,18 @@ export const CITIES: City[] = [
     neighborhoods: "Nakoma, Marquette, Vilas, Dudgeon-Monroe, and Tenney-Lapham.",
     photo: {
       kind: "pair",
-      before: "/projects/decking-before.jpg",
-      after: "/projects/shingle-after-1.jpg",
-      alt: "Worn shingle roof before replacement, and a new architectural shingle roof after",
-      caption: "Before and after: an asphalt shingle roof replacement.",
+      before: "/projects/madison-p1-before.jpg",
+      after: "/projects/madison-p1-after.jpg",
+      alt: "Before and after: full shingle roof replacement on a Madison, WI home",
+      beforeAlt: "Worn green shingle roof with vent pipes, a satellite dish and a stone chimney, before replacement",
+      afterAlt: "New gray architectural shingle roof with new vent pipes and a stone chimney",
+      caption: "Before and after: full shingle roof replacement with new vents.",
+      secondPair: {
+        before: "/projects/madison-p2-before.jpg",
+        after: "/projects/madison-p2-after.jpg",
+        beforeAlt: "Faded green shingle roof with a skylight and a roof valley, before replacement",
+        afterAlt: "New gray architectural shingle roof with a skylight, seen from above the street",
+      },
     },
     mapQuery: "Madison, WI",
     services: ["roof-repair", "new-installation", "storm-damage"],

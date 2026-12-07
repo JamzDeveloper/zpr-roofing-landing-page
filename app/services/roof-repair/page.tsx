@@ -43,24 +43,6 @@ const INCLUDES = [
   { icon: FileCheck, title: "Workmanship warranty", description: "We back our repair work in writing." },
 ];
 
-const GALLERY = [
-  {
-    image: "/projects/repair-closeup.jpg",
-    title: "Ridge seam repair",
-    description: "Checking a ridge seam during a roof repair.",
-  },
-  {
-    image: "/projects/repair-decking-damage.jpg",
-    title: "Water-damaged decking",
-    description: "Water-damaged decking found during a repair.",
-  },
-  {
-    image: "/projects/repair-progress.jpg",
-    title: "Partial repair in progress",
-    description: "A partial roof repair in progress.",
-  },
-];
-
 const FAQS = [
   {
     q: "How do you find the source of a roof leak?",
@@ -129,21 +111,6 @@ export default function RoofRepairPage() {
         </div>
       </section>
 
-      <section className="pb-16 px-6">
-        <div className="container mx-auto max-w-5xl">
-          <div className="relative aspect-[16/10] md:aspect-[21/9] rounded-2xl overflow-hidden bg-secondary border border-border">
-            <Image
-              src="/projects/roof-repair-hero.jpg"
-              alt="Finished section of new shingles after a roof repair"
-              fill
-              sizes="(max-width: 1024px) 100vw, 1024px"
-              className="object-cover"
-            />
-          </div>
-          <p className="text-sm text-muted-foreground text-center mt-4 italic">A finished partial roof repair.</p>
-        </div>
-      </section>
-
       <TrustBar />
 
       <section className="py-16 px-6">
@@ -171,28 +138,82 @@ export default function RoofRepairPage() {
       </section>
 
       <section className="py-16 px-6 bg-secondary/30">
-        <div className="container mx-auto max-w-6xl">
+        <div className="container mx-auto max-w-5xl">
           <div className="text-center mb-10">
             <h2 className="font-[family-name:var(--font-display)] text-3xl md:text-4xl font-semibold text-balance">
               Recent repair projects
             </h2>
           </div>
-          <div className="grid md:grid-cols-3 gap-6">
-            {GALLERY.map((p) => (
-              <div key={p.image} className="group">
-                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border mb-3">
+
+          <div className="mb-12">
+            <div className="grid md:grid-cols-2 gap-4">
+              <div>
+                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
                   <Image
-                    src={p.image}
-                    alt={p.description}
+                    src="/projects/roof-repair-before.jpg"
+                    alt="Rotten wood on a roof before the repair"
                     fill
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover"
                   />
+                  <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
+                    Before
+                  </span>
                 </div>
-                <h3 className="font-semibold text-foreground mb-1">{p.title}</h3>
-                <p className="text-sm text-muted-foreground">{p.description}</p>
+                <p className="text-sm text-muted-foreground text-center mt-3 italic">
+                  Rotten wood on the roof before the repair.
+                </p>
               </div>
-            ))}
+              <div>
+                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
+                  <Image
+                    src="/projects/roof-repair-after.jpg"
+                    alt="Finished partial roof repair with new shingles"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                  <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
+                    After
+                  </span>
+                </div>
+                <p className="text-sm text-muted-foreground text-center mt-3 italic">
+                  The finished partial roof repair.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div className="grid md:grid-cols-2 gap-4">
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
+                <Image
+                  src="/projects/roof-repair-chimney-before.jpg"
+                  alt="Loose, rusted flashing at the base of a white brick chimney on a shingle roof"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
+                  Before
+                </span>
+              </div>
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
+                <Image
+                  src="/projects/roof-repair-chimney-after.jpg"
+                  alt="New brown metal flashing around a white brick chimney, with a ZPR crew member working nearby"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
+                  After
+                </span>
+              </div>
+            </div>
+            <p className="text-sm text-muted-foreground text-center mt-4 italic">
+              Before and after: chimney flashing replaced.
+            </p>
           </div>
         </div>
       </section>
