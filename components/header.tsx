@@ -5,9 +5,15 @@ import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { ChevronDown, X } from "lucide-react";
-import { CITIES_IL, CITIES_WI, SERVICES } from "@/lib/site-data";
+import { CITIES_IL, CITIES_WI, SERVICE_GROUPS, SERVICES } from "@/lib/site-data";
 
-const servicesMenu = SERVICES.map((s) => ({ label: s.label, href: `/services/${s.slug}` }));
+const servicesMenu = SERVICE_GROUPS.map((group) => ({
+  label: group.label,
+  items: group.slugs
+    .map((slug) => SERVICES.find((s) => s.slug === slug))
+    .filter((s): s is (typeof SERVICES)[number] => Boolean(s))
+    .map((s) => ({ label: s.label, href: `/services/${s.slug}` })),
+}));
 
 const topLinks = [
   { label: "Portfolio", href: "/portfolio" },
@@ -103,20 +109,29 @@ function ServicesDropdown({ isScrolled }: { isScrolled: boolean }) {
   return (
     <Dropdown label="Services" isScrolled={isScrolled}>
       {(close) => (
-        <ul className="py-1">
-          {servicesMenu.map((item) => (
-            <li key={item.href}>
-              <Link
-                href={item.href}
-                onClick={close}
-                role="menuitem"
-                className="block px-4 py-2.5 text-sm text-foreground rounded-lg hover:bg-secondary transition-colors"
-              >
-                {item.label}
-              </Link>
-            </li>
+        <div className="min-w-[280px] py-2 space-y-2">
+          {servicesMenu.map((group) => (
+            <div key={group.label}>
+              <span className="mx-3 mb-1 inline-block px-2.5 py-1 rounded-full bg-primary/10 text-[0.7rem] font-semibold text-primary uppercase tracking-wider">
+                {group.label}
+              </span>
+              <ul>
+                {group.items.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      onClick={close}
+                      role="menuitem"
+                      className="block px-4 py-2 text-sm text-foreground rounded-lg hover:bg-secondary transition-colors"
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
-        </ul>
+        </div>
       )}
     </Dropdown>
   );
@@ -128,9 +143,9 @@ function ServiceAreasDropdown({ isScrolled }: { isScrolled: boolean }) {
       {(close) => (
         <div className="min-w-[480px] grid grid-cols-2 gap-2 p-2">
           <div>
-            <p className="px-3 pt-2 pb-1 text-xs font-semibold text-muted-foreground uppercase tracking-wider">
+            <span className="mb-1 inline-block px-2.5 py-1 rounded-full bg-primary/10 text-[0.7rem] font-semibold text-primary uppercase tracking-wider">
               Illinois
-            </p>
+            </span>
             <ul>
               {CITIES_IL.map((c) => (
                 <li key={c.slug}>
@@ -147,9 +162,9 @@ function ServiceAreasDropdown({ isScrolled }: { isScrolled: boolean }) {
             </ul>
           </div>
           <div>
-            <p className="px-3 pt-2 pb-1 text-xs font-semibold text-muted-foreground uppercase tracking-wider">
+            <span className="mb-1 inline-block px-2.5 py-1 rounded-full bg-primary/10 text-[0.7rem] font-semibold text-primary uppercase tracking-wider">
               Wisconsin
-            </p>
+            </span>
             <ul>
               {CITIES_WI.map((c) => (
                 <li key={c.slug}>
@@ -341,7 +356,6 @@ export function Header() {
 
               <nav className="px-6 py-6">
                 <div className="space-y-1">
-                  {/* Services group */}
                   <button
                     type="button"
                     onClick={() => setMobileSvc((v) => !v)}
@@ -352,22 +366,30 @@ export function Header() {
                     <ChevronDown className={`w-4 h-4 transition-transform ${mobileSvc ? "rotate-180" : ""}`} />
                   </button>
                   {mobileSvc && (
-                    <ul className="pl-4 border-l border-border ml-4 mb-2">
-                      {servicesMenu.map((item) => (
-                        <li key={item.href}>
-                          <Link
-                            href={item.href}
-                            onClick={closeMenu}
-                            className="block px-4 py-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
-                          >
-                            {item.label}
-                          </Link>
-                        </li>
+                    <div className="pl-4 border-l border-border ml-4 mb-2 space-y-3">
+                      {servicesMenu.map((group) => (
+                        <div key={group.label}>
+                          <span className="ml-4 mb-1 inline-block px-2.5 py-1 rounded-full bg-primary/10 text-[0.7rem] font-semibold text-primary uppercase tracking-wider">
+                            {group.label}
+                          </span>
+                          <ul>
+                            {group.items.map((item) => (
+                              <li key={item.href}>
+                                <Link
+                                  href={item.href}
+                                  onClick={closeMenu}
+                                  className="block px-4 py-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors"
+                                >
+                                  {item.label}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
                       ))}
-                    </ul>
+                    </div>
                   )}
 
-                  {/* Service Areas group */}
                   <button
                     type="button"
                     onClick={() => setMobileAreas((v) => !v)}
@@ -387,9 +409,9 @@ export function Header() {
                         View all service areas →
                       </Link>
                       <div>
-                        <p className="px-4 pb-1 text-xs font-semibold text-muted-foreground uppercase tracking-wider">
+                        <span className="ml-4 mb-1 inline-block px-2.5 py-1 rounded-full bg-primary/10 text-[0.7rem] font-semibold text-primary uppercase tracking-wider">
                           Illinois
-                        </p>
+                        </span>
                         <ul>
                           {CITIES_IL.map((c) => (
                             <li key={c.slug}>
@@ -405,9 +427,9 @@ export function Header() {
                         </ul>
                       </div>
                       <div>
-                        <p className="px-4 pb-1 text-xs font-semibold text-muted-foreground uppercase tracking-wider">
+                        <span className="ml-4 mb-1 inline-block px-2.5 py-1 rounded-full bg-primary/10 text-[0.7rem] font-semibold text-primary uppercase tracking-wider">
                           Wisconsin
-                        </p>
+                        </span>
                         <ul>
                           {CITIES_WI.map((c) => (
                             <li key={c.slug}>

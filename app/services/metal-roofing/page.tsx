@@ -12,6 +12,7 @@ import {
 } from "@/components/ui/accordion";
 import { ArrowRight, Phone, Layers, Wind, Snowflake, Clock } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 import { BUSINESS } from "@/lib/site-data";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
@@ -106,7 +107,7 @@ export default function MetalRoofingPage() {
               A core specialty
             </div>
             <h1 className="font-[family-name:var(--font-display)] text-4xl md:text-6xl font-semibold text-balance mb-6">
-              Standing Seam Metal Roofing
+              Metal Roofing
             </h1>
             <p className="text-lg text-muted-foreground text-balance mb-8">
               Metal roofs sit at the long end of the service-life range, and they suit the open exposure of farmhouse
@@ -132,6 +133,22 @@ export default function MetalRoofingPage() {
       </section>
 
       <TrustBar />
+
+      <section className="py-16 px-6 bg-secondary/30">
+        <div className="container mx-auto max-w-3xl">
+          <h2 className="font-[family-name:var(--font-display)] text-3xl md:text-4xl font-semibold mb-6 text-balance">
+            Standing Seam and Exposed Fastener Metal Roofs
+          </h2>
+          <div className="space-y-5 text-muted-foreground leading-relaxed">
+            <p>
+              We install two types of metal roofs. Standing seam roofs use raised seams that lock the panels together,
+              with the fasteners hidden underneath. Exposed fastener roofs attach the panels with screws through the face
+              of the metal, which usually makes them the more budget-friendly option. We will help you decide which one
+              fits your home or building.
+            </p>
+          </div>
+        </div>
+      </section>
 
       <section className="py-16 px-6">
         <div className="container mx-auto max-w-3xl">
@@ -184,7 +201,123 @@ export default function MetalRoofingPage() {
         </div>
       </section>
 
-      <section className="py-20 px-6">
+      <section className="py-16 px-6">
+        <div className="container mx-auto max-w-6xl">
+          <div className="text-center mb-10">
+            <h2 className="font-[family-name:var(--font-display)] text-3xl md:text-4xl font-semibold text-balance">
+              Recent metal roof projects
+            </h2>
+          </div>
+
+          <div className="mb-12">
+            <div className="grid md:grid-cols-2 gap-4">
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
+                <Image
+                  src="/projects/metal-p1-before.jpg"
+                  alt="Gravel-surfaced roof with a brick chimney on a white house, before replacement"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
+                  Before
+                </span>
+              </div>
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
+                <Image
+                  src="/projects/metal-p1-after.jpg"
+                  alt="New silver exposed fastener metal roof on a white house"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
+                  After
+                </span>
+              </div>
+            </div>
+            <p className="text-sm text-muted-foreground text-center mt-4 italic">
+              Replaced an existing torch-down roof with gravel surfacing with a new exposed fastener metal roof.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6 mb-12">
+            <div>
+              <div className="grid grid-cols-2 gap-3">
+                <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-secondary border border-border">
+                  <Image
+                    src="/projects/metal-p2-before.jpg"
+                    alt="Brick chimney with cracked mortar on a gravel roof"
+                    fill
+                    sizes="(max-width: 768px) 50vw, 25vw"
+                    className="object-cover"
+                  />
+                  <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
+                    Before
+                  </span>
+                </div>
+                <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-secondary border border-border">
+                  <Image
+                    src="/projects/metal-p2-after.jpg"
+                    alt="Brick chimney with new metal flashing on a new metal roof"
+                    fill
+                    sizes="(max-width: 768px) 50vw, 25vw"
+                    className="object-cover"
+                  />
+                  <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
+                    After
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div className="grid grid-cols-2 gap-3">
+                <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-secondary border border-border">
+                  <Image
+                    src="/projects/metal-p3-before.jpg"
+                    alt="Flat gravel roof with a brick chimney, before metal roof installation"
+                    fill
+                    sizes="(max-width: 768px) 50vw, 25vw"
+                    className="object-cover"
+                  />
+                  <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
+                    Before
+                  </span>
+                </div>
+                <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-secondary border border-border">
+                  <Image
+                    src="/projects/metal-p3-after.jpg"
+                    alt="New silver metal roof with a vent pipe and a ZPR Roofing truck parked below"
+                    fill
+                    sizes="(max-width: 768px) 50vw, 25vw"
+                    className="object-cover"
+                  />
+                  <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
+                    After
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="max-w-xl mx-auto">
+            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
+              <Image
+                src="/projects/metal-fallback.jpg"
+                alt="Red exposed fastener metal roof on a long farm building"
+                fill
+                sizes="(max-width: 768px) 100vw, 576px"
+                className="object-cover"
+              />
+            </div>
+            <p className="text-sm text-muted-foreground text-center mt-3 italic">
+              Exposed fastener metal roof.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 px-6 bg-secondary/30">
         <div className="container mx-auto max-w-3xl">
           <h2 className="font-[family-name:var(--font-display)] text-3xl md:text-4xl font-semibold mb-10 text-center text-balance">
             Metal roofing FAQs

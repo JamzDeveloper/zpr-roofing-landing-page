@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.zprroofing.com"),
   title: {
     default: "ZPR Roofing | Roofer in Rockford, IL & Southern Wisconsin",
-    template: "%s | ZPR Roofing",
+    template: "%s",
   },
   description:
     "Family-owned roofing contractor serving Northern Illinois and Southern Wisconsin. Roof repair, replacement, metal, commercial and storm damage. Free estimates.",
@@ -59,6 +59,10 @@ export default function RootLayout({
         <meta
           name="google-site-verification"
           content="NiC6IylfCAzclWxmgAPnSclJry1FegpyeW5TNUck2UQ"
+        />
+        <meta
+          name="google-site-verification"
+          content="CCCAzdp08PKwCUqZwT3vyK0kqMAM4RR-g2oC7UkpGZU"
         />
         <link
           rel="icon"

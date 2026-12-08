@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: "What roofing materials do you install?",
-    a: "Architectural asphalt shingles, standing seam metal, and specialty shingles like F-Wave. For flat and low-slope sections, we work with TPO and EPDM single-ply systems. We help you pick the material that fits the home, the look you want, and the budget.",
+    a: "Architectural asphalt shingles, standing seam metal, tile roofs, and specialty shingles like F-Wave. For flat and low-slope sections, we work with TPO and EPDM single-ply systems. We help you pick the material that fits the home, the look you want, and the budget.",
   },
   {
     q: "How long does a roof replacement take?",
@@ -52,31 +52,6 @@ const FAQS = [
   {
     q: "Do you handle the tear-off and cleanup?",
     a: "Yes. A full replacement means tearing off the old roof down to the decking, inspecting what we find, replacing any damaged wood, installing underlayment and flashing, and then the new roof system. We use tarps to protect landscaping, run magnetic sweeps for nails, and leave the yard cleaner than we found it.",
-  },
-];
-
-const PAIRS = [
-  {
-    before: "/projects/decking-before.jpg",
-    after: "/projects/shingle-after-1.jpg",
-    beforeAlt: "Worn asphalt shingle roof before replacement",
-    afterAlt: "New architectural shingle roof",
-    caption: "Before and after: a shingle roof replacement.",
-  },
-  {
-    before: "/projects/chimney-before.jpg",
-    after: "/projects/chimney-after.jpg",
-    beforeAlt: "Worn chimney flashing and shingles before replacement",
-    afterAlt: "New shingles and chimney flashing after replacement",
-    caption: "Before and after: old chimney flashing replaced with new flashing.",
-  },
-  {
-    before: "/projects/decking-damage.jpg",
-    after: "/projects/decking-after.jpg",
-    beforeAlt: "Damaged wood found at the roof deck during tear-off",
-    afterAlt: "New underlayment installed over sound decking",
-    caption:
-      "Damaged wood found during tear-off. We replace damaged decking before the new roof goes on.",
   },
 ];
 
@@ -175,38 +150,82 @@ export default function RoofReplacementPage() {
               Recent replacements
             </h2>
           </div>
-          <div className="space-y-10">
-            {PAIRS.map((pair, i) => (
-              <div key={i}>
-                <div className="grid md:grid-cols-2 gap-4">
-                  <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
-                    <Image
-                      src={pair.before}
-                      alt={pair.beforeAlt}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover"
-                    />
-                    <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
-                      Before
-                    </span>
-                  </div>
-                  <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
-                    <Image
-                      src={pair.after}
-                      alt={pair.afterAlt}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover"
-                    />
-                    <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
-                      After
-                    </span>
-                  </div>
-                </div>
-                <p className="text-sm text-muted-foreground text-center mt-3 italic">{pair.caption}</p>
+
+          <div className="mb-14">
+            <div className="grid md:grid-cols-2 gap-4">
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
+                <Image
+                  src="/projects/replace-p1-before.jpg"
+                  alt="Faded red shingle roof with three skylights, before replacement"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
+                  Before
+                </span>
               </div>
-            ))}
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
+                <Image
+                  src="/projects/replace-p1-after.jpg"
+                  alt="New gray architectural shingle roof with three skylights"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
+                  After
+                </span>
+              </div>
+            </div>
+            <p className="text-sm text-muted-foreground text-center mt-4 italic">
+              Shingle roof replacement.
+            </p>
+          </div>
+
+          <div>
+            <div className="grid md:grid-cols-2 gap-4">
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
+                <Image
+                  src="/projects/replace-p2-before.jpg"
+                  alt="Worn gray and red shingle roof seen from the ridge, before replacement"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
+                  Before
+                </span>
+              </div>
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-background border border-border">
+                <Image
+                  src="/projects/replace-p2-after.jpg"
+                  alt="New architectural shingle roof with new vents, seen from the ridge"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
+                  After
+                </span>
+              </div>
+            </div>
+            <p className="text-sm text-muted-foreground text-center mt-4 italic">
+              Shingle roof &amp; damaged decking replacement.
+            </p>
+
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6">
+              {[
+                { src: "/projects/replace-p2-tearoff.jpg", alt: "Roof stripped to the decking during tear-off, with old and new decking panels" },
+                { src: "/projects/replace-p2-decking-1.jpg", alt: "Roof decking with sections removed, showing gaps where damaged boards came out" },
+                { src: "/projects/replace-p2-decking-2.jpg", alt: "Open roof showing a bathroom exhaust duct that ends inside the attic insulation" },
+                { src: "/projects/replace-p2-decking-replaced.jpg", alt: "New roof decking installed, with a crew member nailing panels" },
+              ].map((t) => (
+                <div key={t.src} className="relative aspect-[4/3] rounded-xl overflow-hidden bg-background border border-border">
+                  <Image src={t.src} alt={t.alt} fill sizes="(max-width: 768px) 50vw, 25vw" className="object-cover" />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

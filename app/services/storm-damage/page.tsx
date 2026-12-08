@@ -109,19 +109,39 @@ export default function StormDamagePage() {
       </section>
 
       <section className="pb-16 px-6">
-        <div className="container mx-auto max-w-5xl">
-          <div className="relative aspect-[16/10] md:aspect-[21/9] rounded-2xl overflow-hidden bg-secondary border border-border">
-            <Image
-              src="/projects/repair-water-stain.jpg"
-              alt="Water staining measured at a roof edge during an inspection"
-              fill
-              sizes="(max-width: 1024px) 100vw, 1024px"
-              className="object-cover"
-            />
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid md:grid-cols-3 gap-4">
+            {[
+              {
+                src: "/projects/storm-1.jpg",
+                alt: "Hail hits circled in chalk on roof shingles",
+                caption: "Hail hits circled in chalk during a storm damage inspection.",
+              },
+              {
+                src: "/projects/storm-2.jpg",
+                alt: "Sections of a roof marked in chalk to document hail damage",
+                caption: "Inspection areas marked off in chalk to document hail damage across the roof.",
+              },
+              {
+                src: "/projects/storm-3.jpg",
+                alt: "Dented roof vent from hail",
+                caption: "Hail dents on a roof vent.",
+              },
+            ].map((p) => (
+              <div key={p.src}>
+                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
+                  <Image
+                    src={p.src}
+                    alt={p.alt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                    className="object-cover"
+                  />
+                </div>
+                <p className="text-sm text-muted-foreground text-center mt-3 italic">{p.caption}</p>
+              </div>
+            ))}
           </div>
-          <p className="text-sm text-muted-foreground text-center mt-4 italic">
-            Water staining measured at the roof edge during an inspection.
-          </p>
         </div>
       </section>
 
@@ -150,23 +170,6 @@ export default function StormDamagePage() {
               with.
             </p>
           </div>
-        </div>
-      </section>
-
-      <section className="py-10 px-6">
-        <div className="container mx-auto max-w-5xl">
-          <div className="relative aspect-[16/10] md:aspect-[21/9] rounded-2xl overflow-hidden bg-secondary border border-border">
-            <Image
-              src="/projects/repair-decking-damage.jpg"
-              alt="Water-damaged roof decking found during a repair"
-              fill
-              sizes="(max-width: 1024px) 100vw, 1024px"
-              className="object-cover"
-            />
-          </div>
-          <p className="text-sm text-muted-foreground text-center mt-4 italic">
-            Water-damaged decking found during a repair.
-          </p>
         </div>
       </section>
 

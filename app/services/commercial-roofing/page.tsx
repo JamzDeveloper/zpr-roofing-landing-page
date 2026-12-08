@@ -135,34 +135,35 @@ export default function CommercialRoofingPage() {
       <section className="pb-16 px-6">
         <div className="container mx-auto max-w-5xl">
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
-              <Image
-                src="/projects/low-slope-before.jpg"
-                alt="Low-slope roof during tear-off"
-                fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className="object-cover"
-              />
-              <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground backdrop-blur">
-                Before
-              </span>
+            <div>
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
+                <Image
+                  src="/projects/commercial-flat-roof.jpg"
+                  alt="Black EPDM rubber membrane on a flat roof with a brick chimney"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
+              <p className="text-sm text-muted-foreground text-center mt-3 italic">
+                EPDM rubber flat roof.
+              </p>
             </div>
-            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
-              <Image
-                src="/projects/low-slope-after.jpg"
-                alt="Finished low-slope roof"
-                fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className="object-cover"
-              />
-              <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/90 text-xs font-medium text-primary-foreground backdrop-blur">
-                After
-              </span>
+            <div>
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-secondary border border-border">
+                <Image
+                  src="/projects/commercial-storage-units.jpg"
+                  alt="New dark shingle roof on a row of storage units with orange doors"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
+              <p className="text-sm text-muted-foreground text-center mt-3 italic">
+                New shingle roof on storage units.
+              </p>
             </div>
           </div>
-          <p className="text-sm text-muted-foreground text-center mt-4 italic">
-            Before and after: a residential low-slope roof installation.
-          </p>
         </div>
       </section>
 
