@@ -82,6 +82,10 @@ export function Hero() {
             <img
               src="https://app.gethearth.com/contractor_images/zpr-roofing/banner.jpg?size_id=700x110&color=zero_percent"
               alt="Financing Options Available"
+              width={700}
+              height={110}
+              decoding="async"
+              fetchPriority="low"
               className="max-w-full h-auto rounded-lg shadow-2xl mx-auto"
               style={{ maxHeight: "110px", width: "auto" }}
             />

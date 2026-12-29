@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: "What roofing materials do you install?",
-    a: "Architectural asphalt shingles, standing seam metal, tile roofs, and specialty shingles like F-Wave. For flat and low-slope sections, we work with TPO and EPDM single-ply systems. We help you pick the material that fits the home, the look you want, and the budget.",
+    a: "Architectural asphalt shingles, standing seam and exposed fastener metal, tile roofs, and specialty shingles like F-Wave. For flat and low-slope sections, we work with TPO and EPDM single-ply systems. We help you pick the material that fits the home, the look you want, and the budget.",
   },
   {
     q: "How long does a roof replacement take?",
@@ -57,7 +57,7 @@ const FAQS = [
 
 const INCLUDES = [
   { icon: Home, title: "Full tear-off", description: "Old roof removed down to the decking, so hidden damage is found and fixed before the new roof goes on." },
-  { icon: Award, title: "Quality materials", description: "Architectural asphalt, standing seam metal, or specialty shingles — chosen to fit the home and budget." },
+  { icon: Award, title: "Quality materials", description: "Architectural asphalt, standing seam and exposed fastener metal, or specialty shingles, chosen to fit the home and budget." },
   { icon: Users, title: "In-house crew", description: "The same crew that inspects your roof installs it. No subcontractors." },
   { icon: CalendarCheck, title: "Written scope", description: "You get a clear scope of work with photos, timing, and pricing before anything starts." },
 ];
@@ -120,24 +120,31 @@ export default function RoofReplacementPage() {
 
       <section className="py-16 px-6">
         <div className="container mx-auto max-w-3xl">
-          <h2 className="font-[family-name:var(--font-display)] text-3xl md:text-4xl font-semibold mb-6 text-balance">
-            What a full replacement actually involves
+          <div className="space-y-5 text-muted-foreground leading-relaxed">
+            <p>
+              At ZPR Roofing, we bring over 15 years of hands-on roofing and exterior construction experience directly
+              to homeowners and property owners. Our background comes from working in the field, not behind a desk,
+              which allows us to provide real-world knowledge, honest recommendations, and quality workmanship on every
+              project. We proudly use our own in-house roofing crew for all installations and repairs, helping ensure
+              consistent quality control and accountability.
+            </p>
+            <p>
+              Our company was founded on the belief that homeowners should have direct access to knowledgeable
+              professionals who understand proper roofing systems, repair methods, ventilation requirements, and quality
+              installation practices. From inspection to project completion, our goal is to deliver reliable service,
+              clear communication, and workmanship we stand behind.
+            </p>
+          </div>
+
+          <h2 className="font-[family-name:var(--font-display)] text-3xl md:text-4xl font-semibold mt-10 mb-6 text-balance">
+            Roofing materials we install
           </h2>
           <div className="space-y-5 text-muted-foreground leading-relaxed">
             <p>
-              A reroof is only as good as what is underneath it. We tear the old roof off, inspect the decking, and
-              replace any damaged wood before anything new goes down. That one step is the difference between a roof
-              that holds for its full service life and a roof that develops the same problems again in a few years.
-            </p>
-            <p>
-              From there, the new system goes together in the right order: ice-and-water shield at the eaves and
-              valleys, synthetic underlayment, properly cut flashing at chimneys and walls, drip edge, and then your
-              chosen roof surface. We take photos as we go, so you see what was done, not just the finished result.
-            </p>
-            <p>
-              For material, most of our shingle replacements use architectural asphalt. Standing seam metal is a core
-              specialty for farmhouses and acreage properties. For a distinctive look that still handles the Midwest
-              weather, we also install F-Wave specialty shingles.
+              We install architectural asphalt shingles, and we also specialize in standing seam and exposed fastener
+              metal roofing for homes, farmhouses, and acreage properties. If you want a distinctive shingle profile, we
+              offer F-Wave synthetic shingles. We&apos;ll walk you through the options based on your roof design, the
+              look you want, and your budget.
             </p>
           </div>
         </div>

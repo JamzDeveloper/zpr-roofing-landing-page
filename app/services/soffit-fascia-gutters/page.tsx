@@ -72,7 +72,7 @@ const INCLUDES = [
   {
     icon: Hammer,
     title: "Soffit and fascia replacement",
-    description: "Rotted or damaged soffit and fascia removed and replaced together.",
+    description: "Rotted or damaged soffit and fascia removed and replaced.",
   },
   {
     icon: Wind,
@@ -158,7 +158,7 @@ export default function SoffitFasciaGuttersPage() {
             <p>
               Fascia is the board along the edge of your roof that your gutters attach to. Soffit covers the underside of
               the roof overhang. When either one rots or pulls loose, water and pests can get in, and new gutters have
-              nothing solid to hang on. We replace soffit and fascia together as one service.
+              nothing solid to hang on.
             </p>
             <p>
               We find a lot of homes without proper attic ventilation. On some, the soffit looks vented, but there are no

@@ -10,7 +10,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { ArrowRight, Phone, Home, Users, FileText, DollarSign } from "lucide-react";
+import { ArrowRight, Phone, Home, FileText, DollarSign } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
@@ -20,12 +20,12 @@ import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Siding Replacement in Illinois & Wisconsin | ZPR Roofing",
   description:
-    "Siding installation and replacement from ZPR Roofing in Northern Illinois and southern Wisconsin. Same in-house crew as our roofing work. Free estimates.",
+    "Siding installation and replacement from ZPR Roofing in Northern Illinois and southern Wisconsin. Free estimates.",
   alternates: { canonical: "/services/siding" },
   openGraph: {
     title: "Siding Replacement in Illinois & Wisconsin | ZPR Roofing",
     description:
-      "Siding installation and replacement from ZPR Roofing in Northern Illinois and southern Wisconsin. Same in-house crew as our roofing work.",
+      "Siding installation and replacement from ZPR Roofing in Northern Illinois and southern Wisconsin.",
     url: "/services/siding",
   },
   twitter: {
@@ -56,11 +56,6 @@ const INCLUDES = [
     icon: FileText,
     title: "Free estimate",
     description: "We look at your siding in person and give you a written estimate at no cost.",
-  },
-  {
-    icon: Users,
-    title: "In-house crew",
-    description: "The same crew that does our roofing installs your siding. No subcontractors.",
   },
   {
     icon: Home,
@@ -105,9 +100,9 @@ export default function SidingPage() {
               Siding Installation &amp; Replacement
             </h1>
             <p className="text-lg text-muted-foreground text-balance mb-5">
-              Roofing is our main focus, but your roof is only part of what keeps weather out of your home. ZPR Roofing
-              also installs and replaces siding in Rockford, Machesney Park, Rockton, Janesville, and across Northern
-              Illinois and southern Wisconsin, with the same in-house crew that handles our roofing work.
+              Your roof is only part of what keeps weather out of your home. ZPR Roofing also installs and replaces
+              siding in Rockford, Machesney Park, Rockton, Janesville, and across Northern Illinois and southern
+              Wisconsin.
             </p>
             <p className="text-lg text-muted-foreground text-balance mb-8">
               If your siding is cracked, loose, faded, or letting water in, we will look at it, tell you what we see, and
@@ -131,7 +126,7 @@ export default function SidingPage() {
         </div>
       </section>
 
-      <TrustBar />
+      <TrustBar exclude={["in-house"]} />
 
       <section className="py-16 px-6 bg-secondary/30">
         <div className="container mx-auto max-w-6xl">

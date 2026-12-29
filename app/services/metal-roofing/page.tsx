@@ -20,25 +20,25 @@ import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Metal Roofing in Illinois & Wisconsin | ZPR Roofing",
   description:
-    "Standing seam metal roofs installed by a family-owned, in-house crew. Built for farmhouses, acreage homes, and modern builds across Northern Illinois and Southern Wisconsin.",
+    "Standing seam and exposed fastener metal roofs installed by a family-owned, in-house crew. Built for farmhouses, acreage homes, and modern builds across Northern Illinois and Southern Wisconsin.",
   alternates: { canonical: "/services/metal-roofing" },
   openGraph: {
     title: "Metal Roofing in Illinois & Wisconsin | ZPR Roofing",
     description:
-      "Standing seam metal roofs installed by a family-owned, in-house crew. Built for farmhouses, acreage homes, and modern builds.",
+      "Standing seam and exposed fastener metal roofs installed by a family-owned, in-house crew. Built for farmhouses, acreage homes, and modern builds.",
     url: "/services/metal-roofing",
   },
   twitter: {
     card: "summary_large_image",
     title: "Metal Roofing in Illinois & Wisconsin | ZPR Roofing",
     description:
-      "Standing seam metal roofs installed by a family-owned, in-house crew across Northern Illinois and Southern Wisconsin.",
+      "Standing seam and exposed fastener metal roofs installed by a family-owned, in-house crew across Northern Illinois and Southern Wisconsin.",
   },
 };
 
 const FAQS = [
   {
-    q: "How long does a standing seam metal roof last?",
+    q: "How long does a standing seam or exposed fastener metal roof last?",
     a: "Properly installed metal roofs commonly last 40 to 70 years, depending on the panel system, coating, and climate. That is two to three times the service life of a typical asphalt shingle roof, which is why many homeowners who plan to stay in their home long term consider metal.",
   },
   {
@@ -59,7 +59,7 @@ const WHY_METAL = [
   {
     icon: Clock,
     title: "Decades of service life",
-    description: "Properly installed, a standing seam metal roof commonly outlasts asphalt shingles by two to three times.",
+    description: "Properly installed, a standing seam or exposed fastener metal roof commonly outlasts asphalt shingles by two to three times.",
   },
   {
     icon: Snowflake,
@@ -69,7 +69,7 @@ const WHY_METAL = [
   {
     icon: Wind,
     title: "Wind resistance",
-    description: "Interlocked seams and concealed fasteners stand up to the open-wind exposure on acreage properties.",
+    description: "Standing seam and exposed fastener panels both stand up to the open-wind exposure on acreage properties.",
   },
   {
     icon: Layers,
@@ -111,8 +111,8 @@ export default function MetalRoofingPage() {
             </h1>
             <p className="text-lg text-muted-foreground text-balance mb-8">
               Metal roofs sit at the long end of the service-life range, and they suit the open exposure of farmhouse
-              and acreage properties well. We install standing seam systems across Northern Illinois and Southern
-              Wisconsin with our own in-house crew.
+              and acreage properties well. We install standing seam and exposed fastener metal roofs across Northern
+              Illinois and Southern Wisconsin with our own in-house crew.
             </p>
             <div className="flex flex-wrap gap-3">
               <Link href="/contact">
@@ -159,9 +159,9 @@ export default function MetalRoofingPage() {
             <p>
               A lot of the homes in our area are farmhouses, acreage properties, and ranch-style houses with wide,
               low-slope roof planes. Those roofs catch the full force of wind in open country, hold snow all winter, and
-              go through the Midwest freeze-thaw cycle year after year. Standing seam metal was designed for that kind
-              of exposure. Interlocking seams, concealed fasteners, and a surface that sheds snow instead of trapping
-              it.
+              go through the Midwest freeze-thaw cycle year after year. Metal roofing handles that kind of exposure
+              well. Standing seam and exposed fastener panels both shed snow instead of trapping it and stand up to
+              open-country wind.
             </p>
             <p>
               Metal is more expensive up front than asphalt shingles. That is the honest trade-off. In return, you get a
@@ -169,9 +169,9 @@ export default function MetalRoofingPage() {
               plan to stay in the home long term, the math usually works in metal's favor.
             </p>
             <p>
-              We install standing seam systems and will walk you through panel options, color, trim details, and what
-              each one costs over time. If a shingle roof is actually the better fit for your home or budget, we will
-              say so.
+              We install standing seam and exposed fastener systems and will walk you through panel options, color,
+              trim details, and what each one costs over time. If a shingle roof is actually the better fit for your
+              home or budget, we will say so.
             </p>
           </div>
         </div>
