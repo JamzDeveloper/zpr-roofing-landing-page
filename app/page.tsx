@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Header } from "@/components/header";
 import { Hero } from "@/components/hero";
 import { TrustBar } from "@/components/trust-bar";
@@ -7,6 +8,10 @@ import { HomepageServiceArea } from "@/components/homepage-service-area";
 import { Footer } from "@/components/footer";
 import { JsonLd } from "@/components/json-ld";
 import { localBusinessSchema } from "@/lib/schema";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (

@@ -26,9 +26,18 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.zprroofing.com",
     siteName: "ZPR Roofing",
+    images: [
+      {
+        url: "https://www.zprroofing.com/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "ZPR Roofing",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["https://www.zprroofing.com/og-image.png"],
   },
   robots: {
     index: true,
@@ -64,6 +73,10 @@ export default function RootLayout({
           name="google-site-verification"
           content="CCCAzdp08PKwCUqZwT3vyK0kqMAM4RR-g2oC7UkpGZU"
         />
+        <link rel="preconnect" href="https://app.gethearth.com" crossOrigin="" />
+        <link rel="preconnect" href="https://seal-chicago.bbb.org" crossOrigin="" />
+        <link rel="dns-prefetch" href="https://app.gethearth.com" />
+        <link rel="dns-prefetch" href="https://seal-chicago.bbb.org" />
         <link
           rel="icon"
           href="/tab-logo.png"

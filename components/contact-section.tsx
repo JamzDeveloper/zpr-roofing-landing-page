@@ -189,9 +189,13 @@ export function ContactSection() {
             rel="noopener noreferrer"
             className="block hover:opacity-90 transition-opacity"
           >
-            <img 
-              src="https://app.gethearth.com/contractor_images/zpr-roofing/banner.jpg?size_id=700x110&color=zero_percent" 
-              alt="Financing Options Available" 
+            <img
+              src="https://app.gethearth.com/contractor_images/zpr-roofing/banner.jpg?size_id=700x110&color=zero_percent"
+              alt="Financing Options Available"
+              width={700}
+              height={110}
+              loading="lazy"
+              decoding="async"
               className="max-w-full h-auto rounded-lg"
               style={{ maxHeight: '110px', width: 'auto' }}
             />

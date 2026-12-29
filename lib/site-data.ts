@@ -116,7 +116,7 @@ export const CITIES: City[] = [
     nearby: ["rockford-roofing", "loves-park-roofing"],
     copy: {
       s1: "Roofs around the North and South State Street historic districts are old and particular: steep pitches, chimneys, and porch lines with flashing details that a shortcut repair will not hold up. Past Doty Park toward the county fairgrounds and Illinois Route 76, the lots get bigger and the roofs get simpler, on farmhouses and acreage properties with open exposure to wind. We repair and replace both, based on what the roof actually needs.\n\nWe're based in Rockford, about 12 miles west on Route 20, so a Belvidere estimate is not a special trip for us. Our crew is in-house, so the person who inspects your roof is also the one who repairs it.",
-      s2: "Hail, straight-line wind, and heavy snow all take a toll on Boone County roofs. We repair leaks, replace missing or lifted shingles, and move to a full replacement when repairs no longer make sense. If a storm caused the damage, we document it with photos and a written scope you can share with your insurance company.\n\nOn acreage and farmhouse-style properties, standing seam metal is worth a look. It sheds snow, holds up in open wind, and suits the look of those homes well. Metal roofing is one of our core specialties.",
+      s2: "Hail, straight-line wind, and heavy snow all take a toll on Boone County roofs. We repair leaks, replace missing or lifted shingles, and move to a full replacement when repairs no longer make sense. If a storm caused the damage, we document it with photos and a written scope you can share with your insurance company.\n\nOn acreage and farmhouse-style properties, standing seam and exposed fastener metal roofs are worth a look. They shed snow, hold up in open wind, and suit the look of those homes well. Metal roofing is one of our core specialties.",
       s3Heading: "Local roofing conditions in Belvidere",
       s3: "Freeze and thaw does most of the damage here. Snow melts during the day and refreezes overnight, and that cycle pushes water under shingles at the eaves, especially on older homes with limited attic insulation. On the acreage and farmhouse properties near the edge of town, there is nothing to slow the wind down before it hits the roof. We check eaves, valleys, and flashing first on every inspection, since that is where both problems tend to start.",
       s4Heading: "Why ZPR in Belvidere",
@@ -129,7 +129,7 @@ export const CITIES: City[] = [
       },
       {
         q: "Do you install metal roofs on farmhouses and acreage homes near Belvidere?",
-        a: "Yes. Metal roofing is one of our core specialties, including standing seam systems. It is a popular choice for farmhouse-style homes and rural properties because it handles snow and wind well. We can walk you through options during your estimate.",
+        a: "Yes. Metal roofing is one of our core specialties, including standing seam and exposed fastener systems. It is a popular choice for farmhouse-style homes and rural properties because it handles snow and wind well. We can walk you through options during your estimate.",
       },
       {
         q: "How far is your crew from Belvidere?",
@@ -297,7 +297,7 @@ export const CITIES: City[] = [
     nearby: ["machesney-park-roofing", "rockford-roofing", "beloit-roofing"],
     copy: {
       s1: "Roscoe grew fast, and a lot of its housing went up in that same building boom. That puts a large share of the roofs in town at the age where asphalt shingles start to show wear, whether that is in Sagewood, out toward The Ledges, or along Burr Oak Road.\n\nWe're based in Rockford, a short drive north. If you have noticed curling shingles, granules in the gutters, or a few leaks starting, an inspection will tell you whether you need a repair or are getting close to replacement.",
-      s2: "For mid-size family homes, architectural asphalt shingles are the practical choice: durable and a good value. For larger homes near The Ledges Golf Course, more owners want the extra presence of standing seam metal instead.\n\nWe install both, and we're GAF Certified for shingle systems. If storm damage is the reason you're calling, we document it with photos and a written scope for your insurance company.",
+      s2: "For mid-size family homes, architectural asphalt shingles are the practical choice: durable and a good value. For larger homes near The Ledges Golf Course, more owners want the extra presence of standing seam or exposed fastener metal instead.\n\nWe install both, and we're GAF Certified for shingle systems. If storm damage is the reason you're calling, we document it with photos and a written scope for your insurance company.",
       s3Heading: "Local roofing conditions in Roscoe",
       s3: "As asphalt shingles age, granules wash into the gutters, edges curl, and the sealed joints around vents and chimneys start to open up. Homes near the forest preserve sit among mature trees, so falling leaves and branches add wear and hold moisture in the valleys. Spring wind and hail tend to find the weak spots on a roof that is already aging first.",
       s4Heading: "Why ZPR in Roscoe",

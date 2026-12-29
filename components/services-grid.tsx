@@ -29,7 +29,7 @@ const cards = [
   {
     icon: Layers,
     title: "Metal Roofing",
-    description: "Standing seam metal roofs for farmhouses, acreage homes, and modern builds.",
+    description: "Standing seam and exposed fastener metal roofs for farmhouses, acreage homes, and modern builds.",
     href: "/services/metal-roofing",
   },
   {
